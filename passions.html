@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Passions</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .passions-title {
+            text-align: center;
+            color: #123b60;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .passions-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+            line-height: 1.7;
+        }
+
+        .passions-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .passion-card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+            border-top: 5px solid #2675aa;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .passion-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+        }
+
+        .passion-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .passion-card h3 {
+            color: #123b60;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .passion-card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .qualities-section {
+            margin-top: 35px;
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+        }
+
+        .qualities-section h2 {
+            color: #123b60;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .qualities-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .qualities-list span {
+            background: #eaf2f8;
+            color: #205985;
+            padding: 10px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .passions-title {
+                font-size: 24px;
+            }
+
+            .passion-card,
+            .qualities-section {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mon site personnel</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2 class="passions-title">Mes passions</h2>
+
+        <p class="passions-intro">
+            Dans mon temps libre, j'aime pratiquer différentes activités
+            qui me permettent de me divertir, de me détendre et de découvrir
+            de nouvelles expériences.
+        </p>
+
+        <section class="passions-container">
+
+            <div class="passion-card">
+                <div class="passion-icon">⚽</div>
+                <h3>Football</h3>
+                <p>
+                    J'aime le football pour son esprit d'équipe,
+                    sa compétition et les émotions qu'il procure.
+                </p>
+            </div>
+
+            <div class="passion-card">
+                <div class="passion-icon">🏀</div>
+                <h3>Basketball</h3>
+                <p>
+                    Le basketball me passionne pour sa rapidité,
+                    sa stratégie et son esprit collectif.
+                </p>
+            </div>
+
+            <div class="passion-card">
+                <div class="passion-icon">🎣</div>
+                <h3>Pêche</h3>
+                <p>
+                    La pêche est une activité qui me permet de me détendre,
+                    de profiter de la nature et de passer du temps au calme.
+                </p>
+            </div>
+
+            <div class="passion-card">
+                <div class="passion-icon">🎮</div>
+                <h3>Jeux vidéo</h3>
+                <p>
+                    J'aime les jeux vidéo pour le divertissement,
+                    les défis et les expériences interactives qu'ils offrent.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="qualities-section">
+            <h2>Mes qualités personnelles</h2>
+
+            <div class="qualities-list">
+                <span>Sérieux et responsable</span>
+                <span>Motivé et dynamique</span>
+                <span>Esprit d'équipe</span>
+                <span>Capacité d'adaptation</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Mon site personnel</p>
+    </footer>
+
+</body>
+
+</html>

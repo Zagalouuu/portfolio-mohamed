@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Matières et Projets</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .matieres-title {
+            text-align: center;
+            color: #123b60;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .matieres-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .matieres-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .matiere-card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+            border-top: 5px solid #2675aa;
+            transition: 0.3s;
+        }
+
+        .matiere-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+        }
+
+        .matiere-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .matiere-card h3 {
+            color: #123b60;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .matiere-card ul {
+            padding-left: 20px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .matiere-card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .projects-section {
+            margin-top: 35px;
+        }
+
+        .projects-section h2 {
+            color: #123b60;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+            border-left: 5px solid #2675aa;
+        }
+
+        .project-card h3 {
+            color: #123b60;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .matieres-title {
+                font-size: 24px;
+            }
+
+            .matiere-card,
+            .project-card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mes Matières et Projets</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2 class="matieres-title">Les matières étudiées</h2>
+
+        <p class="matieres-intro">
+            Découvrez les différents domaines et matières étudiés durant mon parcours universitaire.
+        </p>
+
+        <section class="matieres-container">
+
+            <!-- Langages de programmation -->
+            <div class="matiere-card">
+                <div class="matiere-icon">💻</div>
+                <h3>Langages de programmation</h3>
+                <ul>
+                    <li>Langage C</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                </ul>
+            </div>
+
+            <!-- Frameworks -->
+            <div class="matiere-card">
+                <div class="matiere-icon">⚙️</div>
+                <h3>Frameworks et technologies</h3>
+                <ul>
+                    <li>.NET</li>
+                    <li>Spring Boot</li>
+                    <li>React</li>
+                    <li>Flutter</li>
+                    <li>Autres frameworks et technologies</li>
+                </ul>
+            </div>
+
+            <!-- Mathématiques -->
+            <div class="matiere-card">
+                <div class="matiere-icon">📐</div>
+                <h3>Mathématiques et sciences</h3>
+                <ul>
+                    <li>Mathématiques</li>
+                    <li>Systèmes logiques</li>
+                    <li>Logique formelle</li>
+                </ul>
+            </div>
+
+        </section>
+
+
+        <section class="projects-section">
+            <h2>Mes projets réalisés</h2>
+
+            <div class="projects-container">
+
+                <!-- Projet Flutter -->
+                <div class="project-card">
+                    <div class="matiere-icon">📱</div>
+                    <h3>Application mobile avec Flutter</h3>
+                    <p>
+                        Développement d'une application mobile inspirée de Flashscore,
+                        permettant de consulter et de suivre les résultats sportifs.
+                    </p>
+                    <span class="project-tech">Technologie : Flutter</span>
+                </div>
+
+                <!-- Projet Front-end -->
+                <div class="project-card">
+                    <div class="matiere-icon">💻</div>
+                    <h3>Projet individuel en développement Front-end</h3>
+                    <p>
+                        Projet individuel visant à renforcer mes compétences en
+                        développement Front-end à travers la création d'interfaces web.
+                    </p>
+                </div>
+
+                <!-- Projet Unity -->
+                <div class="project-card">
+                    <div class="matiere-icon">🎮</div>
+                    <h3>Développement d'un jeu 2D sous Unity</h3>
+                    <p>
+                        Développement complet d'un jeu vidéo 2D en utilisant
+                        le moteur de jeu Unity.
+                    </p>
+                    <span class="project-tech">Technologie : Unity</span>
+                </div>
+
+                <!-- Projet C# -->
+                <div class="project-card">
+                    <div class="matiere-icon">⚙️</div>
+                    <h3>Projet individuel en C#</h3>
+                    <p>
+                        Réalisation d'un projet individuel en utilisant le langage
+                        de programmation C#, afin de mettre en pratique les
+                        connaissances acquises en programmation.
+                    </p>
+                    <span class="project-tech">Langage : C#</span>
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Mon Site Personnel</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personnel de Mohamed Zghal">
+    <title>Mon Portfolio - Mohamed Zghal</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .contact-info {
+            background: white;
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+        }
+
+        .contact-info h2 {
+            color: #123b60;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #eaf2f8;
+            padding: 15px 22px;
+            border-radius: 10px;
+            color: #123b60;
+        }
+
+        .contact-item .contact-icon {
+            font-size: 25px;
+        }
+
+        .contact-item a {
+            color: #205985;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .contact-info {
+                margin: 20px;
+                padding: 20px;
+            }
+
+            .contact-details {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>Mon Portfolio Personnel</h1>
+        <p>Bienvenue dans mon espace personnel</p>
+
+        <!-- Menu de navigation -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Mon parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section principale -->
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <h2>Bienvenue sur mon portfolio</h2>
+
+                <h3>Bonjour, je suis Mohamed Zghal</h3>
+
+                <h4>Étudiant en cycle d'ingénieur</h4>
+
+                <p class="speciality">
+                    Institut International de Technologie (IIT)
+                </p>
+
+                <p>
+                    Passionné par les nouvelles technologies, l'informatique
+                    et le développement, je cherche toujours à approfondir
+                    mes connaissances et à développer mes compétences.
+                    À travers ce portfolio, je vous invite à découvrir
+                    mon parcours académique, mes compétences, mes projets
+                    et mes centres d'intérêt.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="parcours.html" class="btn">Découvrir mon parcours</a>
+                    <a href="contact.html" class="btn btn-secondary">Me contacter</a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/mohamed_profile.jpg" alt="Photo de Mohamed Zghal">
+            </div>
+        </section>
+
+        <!-- Mes coordonnées -->
+        <section class="contact-info">
+
+            <h2>Mes coordonnées</h2>
+
+            <div class="contact-details">
+
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <strong>Téléphone :</strong><br>
+                        <a href="tel:+21694462000">+216 94 462 000</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <strong>Adresse e-mail :</strong><br>
+                        <a href="mailto:mzghal55@gmail.com">mzghal55@gmail.com</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- À propos de moi -->
+        <section class="about">
+            <h2>À propos de moi</h2>
+
+            <p>
+                Je suis étudiant en cycle d'ingénieur à l'Institut
+                International de Technologie (IIT). Je m'intéresse
+                particulièrement au domaine de l'informatique, aux
+                nouvelles technologies et à la résolution des problèmes.
+            </p>
+
+            <p>
+                Mon objectif est d'enrichir mes connaissances théoriques
+                et pratiques, de participer à des projets intéressants
+                et de développer mon expérience dans le domaine
+                professionnel.
+            </p>
+        </section>
+
+        <!-- Informations personnelles -->
+        <section class="information">
+            <h2>Découvrez mon univers</h2>
+
+            <div class="info-container">
+
+                <div class="info-card">
+                    <h3>🎓 Formation</h3>
+                    <p>
+                        Découvrez mon parcours académique et les différentes
+                        étapes de ma formation.
+                    </p>
+                    <a href="parcours.html">En savoir plus</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>💻 Compétences</h3>
+                    <p>
+                        Découvrez mes compétences techniques, informatiques
+                        et personnelles.
+                    </p>
+                    <a href="competences.html">En savoir plus</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>📁 Projets et stages</h3>
+                    <p>
+                        Consultez mes expériences, mes stages et mes projets
+                        académiques.
+                    </p>
+                    <a href="stages.html">En savoir plus</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>❤️ Mes passions</h3>
+                    <p>
+                        Découvrez mes loisirs, mes passions et les activités
+                        que j'aime pratiquer.
+                    </p>
+                    <a href="passions.html">En savoir plus</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Objectif professionnel -->
+        <section class="objective">
+            <h2>Mon ambition</h2>
+
+            <p>
+                Je souhaite continuer à apprendre, relever de nouveaux défis
+                et mettre en pratique mes connaissances à travers des projets
+                qui me permettront d'évoluer aussi bien sur le plan personnel
+                que professionnel.
+            </p>
+        </section>
+
+        <!-- Réseaux sociaux -->
+        <section class="social">
+            <h2>Retrouvez-moi sur les réseaux sociaux</h2>
+
+            <div class="social-icons">
+
+                <a href="https://www.facebook.com/" target="_blank" class="social-link facebook" aria-label="Facebook">
+                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/facebook.svg" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" class="social-link instagram"
+                    aria-label="Instagram">
+                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" alt="Instagram">
+                </a>
+
+                <a href="https://www.linkedin.com/" target="_blank" class="social-link linkedin" aria-label="LinkedIn">
+                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="LinkedIn">
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Mohamed Zghal - Tous droits réservés.</p>
+        <p>Réalisé dans le cadre d'un projet académique.</p>
+    </footer>
+
+</body>
+
+</html>

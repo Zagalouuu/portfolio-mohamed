@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Stages et Expériences Professionnelles</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .stages-title {
+            text-align: center;
+            color: #123b60;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .stages-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .stages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .stage-card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+            border-top: 5px solid #2675aa;
+            transition: 0.3s;
+        }
+
+        .stage-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+        }
+
+        .stage-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .stage-year {
+            display: inline-block;
+            background: #eaf2f8;
+            color: #205985;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .stage-card h3 {
+            color: #123b60;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .stage-card p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .stage-card ul {
+            padding-left: 20px;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .stage-card li {
+            margin-bottom: 8px;
+        }
+
+        .stage-card strong {
+            color: #205985;
+        }
+
+        .pfe-card {
+            margin-top: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+            border-left: 5px solid #2675aa;
+        }
+
+        .pfe-card h3 {
+            color: #123b60;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .pfe-card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .pfe-subject {
+            background: #eaf2f8;
+            padding: 18px;
+            border-radius: 10px;
+            color: #123b60;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .stages-title {
+                font-size: 24px;
+            }
+
+            .stage-card,
+            .pfe-card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mes Stages et Expériences Professionnelles</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2 class="stages-title">Mes stages</h2>
+        <p class="stages-intro">
+            Découvrez les expériences professionnelles réalisées durant mon parcours académique.
+        </p>
+
+        <section class="stages-container">
+
+            <!-- Stage de première année -->
+            <div class="stage-card">
+                <div class="stage-icon">📡</div>
+
+                <span class="stage-year">2023/2024</span>
+
+                <h3>Stage de première année Licence chez Tunisie Telecom</h3>
+
+                <ul>
+                    <li>
+                        Participation à des descentes sur terrain avec une équipe
+                        de professionnels spécialisés en télécommunications.
+                    </li>
+
+                    <li>
+                        Maîtrise de la communication avec les clients.
+                    </li>
+
+                    <li>
+                        Initiation et apprentissage des bases de la télécommunication.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Stage de deuxième année -->
+            <div class="stage-card">
+                <div class="stage-icon">💻</div>
+
+                <span class="stage-year">2024/2025</span>
+
+                <h3>Stage de deuxième année Licence chez Techvant</h3>
+
+                <ul>
+                    <li>
+                        Création d'une plateforme web de gestion et de suivi
+                        des clients et des déclarations mensuelles pour les
+                        cabinets comptables tunisiens.
+                    </li>
+
+                    <li>
+                        Centralisation des informations et automatisation
+                        des rappels.
+                    </li>
+
+                    <li>
+                        Amélioration du suivi des obligations fiscales et sociales.
+                    </li>
+
+                    <li>
+                        Maîtrise du framework React (Front-end).
+                    </li>
+
+                    <li>
+                        Maîtrise du framework Spring Boot (Back-end).
+                    </li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Projet de fin d'études -->
+        <section class="pfe-card">
+
+            <div class="stage-icon">🏥</div>
+
+            <span class="stage-year">2025-2026</span>
+
+            <h3>Stage de projet de fin d'études chez Clinisys</h3>
+
+            <p>
+                Dans le cadre de mon projet de fin d'études, j'ai travaillé
+                sur le développement d'une application web destinée à faciliter
+                la gestion des prises en charge au sein d'une clinique.
+            </p>
+
+            <div class="pfe-subject">
+                Sujet : Développement d’une application web pour la gestion
+                des Prises en Charge (PEC) en clinique au sein de Clinisys.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Mon Site Personnel</p>
+    </footer>
+
+</body>
+
+</html>

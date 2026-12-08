@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .contact-container {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-container h2 {
+            color: #123b60;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .contact-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #123b60;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #2675aa;
+            box-shadow: 0 0 5px rgba(38, 117, 170, 0.25);
+        }
+
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        .contact-button {
+            width: 100%;
+            padding: 13px;
+            background: #123b60;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-button:hover {
+            background: #2675aa;
+        }
+
+        #confirmation {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #eaf7ee;
+            color: #218838;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .contact-container {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mon site personnel</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours académique</a>
+            <a href="competences.html">Compétences</a>
+            <a href="stages.html">Stages</a>
+            <a href="manifestations.html">Manifestations</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+            <a href="temoignage.html">Témoignage IIT</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contact-container">
+
+            <h2>Contactez-moi</h2>
+
+            <p class="contact-intro">
+                Vous pouvez me contacter en remplissant le formulaire suivant.
+            </p>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="nom">Nom et prénom :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Entrez votre nom et prénom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="sujet">Sujet :</label>
+                    <input type="text" id="sujet" name="sujet" placeholder="Objet de votre message" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre message :</label>
+                    <textarea id="message" name="message" placeholder="Écrivez votre message ici..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="contact-button">
+                    Envoyer le message
+                </button>
+
+            </form>
+
+            <div id="confirmation">
+                Votre formulaire a été validé avec succès !
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Mon site personnel</p>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            document.getElementById("confirmation").style.display = "block";
+
+            this.reset();
+        });
+    </script>
+
+</body>
+
+</html>

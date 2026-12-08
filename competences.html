@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Compétences</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .competences-title {
+            text-align: center;
+            color: #123b60;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .competences-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+            border-top: 5px solid #2675aa;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+        }
+
+        .skill-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .skill-card h3 {
+            color: #123b60;
+            font-size: 21px;
+            margin-bottom: 20px;
+        }
+
+        .skill-item {
+            margin-bottom: 20px;
+        }
+
+        .skill-item h4 {
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .skill-item p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .progress-bar {
+            height: 10px;
+            background: #e5eaf0;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, #123b60, #3989bc);
+            border-radius: 20px;
+        }
+
+        .tools-section {
+            margin-top: 35px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+        }
+
+        .tools-section h2 {
+            color: #123b60;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .tools-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .tool {
+            background: #eaf2f8;
+            color: #123b60;
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tool:hover {
+            background: #123b60;
+            color: white;
+            transform: translateY(-4px);
+        }
+
+        .soft-skills {
+            margin-top: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+        }
+
+        .soft-skills h2 {
+            color: #123b60;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .soft-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .soft-list span {
+            background: #eaf2f8;
+            color: #205985;
+            padding: 10px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Logos des technologies */
+        .tech-name {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .tech-name img {
+            width: 30px;
+            height: 30px;
+            object-fit: contain;
+        }
+
+        .tech-name h4 {
+            margin: 0;
+        }
+
+        .tool img {
+            width: 25px;
+            height: 25px;
+            object-fit: contain;
+        }
+
+        @media(max-width: 600px) {
+            .competences-title {
+                font-size: 24px;
+            }
+
+            .skill-card,
+            .tools-section,
+            .soft-skills {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mes Compétences</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2 class="competences-title">Mes Compétences</h2>
+
+        <p class="competences-intro">
+            Les connaissances et les outils que j'ai développés durant
+            mon parcours académique.
+        </p>
+
+        <section class="skills-container">
+
+            <!-- Langages de programmation -->
+            <div class="skill-card">
+
+                <div class="skill-icon">💻</div>
+
+                <h3>Langages de programmation</h3>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                            alt="HTML">
+                        <h4>HTML</h4>
+                    </div>
+                    <p>Langage utilisé pour structurer les pages web.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                            alt="CSS">
+                        <h4>CSS</h4>
+                    </div>
+                    <p>Langage utilisé pour la mise en forme et le design des pages web.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 70%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                            alt="JavaScript">
+                        <h4>JavaScript</h4>
+                    </div>
+                    <p>Langage utilisé pour rendre les pages web interactives et dynamiques.</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                            alt="Python">
+                        <h4>Python</h4>
+                    </div>
+                    <p>Langage de programmation polyvalent.</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                            alt="C#">
+                        <h4>C#</h4>
+                    </div>
+                    <p>Langage de programmation orienté objet.</p>
+                </div>
+
+            </div>
+
+            <!-- Environnements de développement -->
+            <div class="skill-card">
+
+                <div class="skill-icon">⚙️</div>
+
+                <h3>Environnements de développement</h3>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                            alt="Visual Studio Code">
+                        <h4>Visual Studio Code</h4>
+                    </div>
+                    <p>
+                        Éditeur de code utilisé pour développer
+                        et modifier des pages web.
+                    </p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
+                            alt="Jira">
+                        <h4>Jira</h4>
+                    </div>
+                    <p>Outil de gestion de projets et de suivi des tâches.</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"
+                            alt="DB Browser for SQLite">
+                        <h4>DB Browser for SQLite</h4>
+                    </div>
+                    <p>Outil utilisé pour gérer et consulter les bases de données SQLite.</p>
+                </div>
+
+            </div>
+
+            <!-- Frameworks -->
+            <div class="skill-card">
+
+                <div class="skill-icon">🚀</div>
+
+                <h3>Frameworks</h3>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+                            alt="React">
+                        <h4>React</h4>
+                    </div>
+                    <p>Bibliothèque JavaScript utilisée pour créer des interfaces web.</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="tech-name">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+                            alt="Spring Boot">
+                        <h4>Spring Boot</h4>
+                    </div>
+                    <p>Framework Java utilisé pour développer des applications backend.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Outils -->
+        <section class="tools-section">
+
+            <h2>Mes outils informatiques</h2>
+
+            <div class="tools-container">
+                <div class="tool">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                        alt="HTML">
+                    HTML
+                </div>
+
+                <div class="tool">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                        alt="CSS">
+                    CSS
+                </div>
+
+                <div class="tool">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                        alt="JavaScript">
+                    JavaScript
+                </div>
+
+                <div class="tool">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                        alt="Visual Studio Code">
+                    Visual Studio Code
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Compétences personnelles -->
+        <section class="soft-skills">
+
+            <h2>Qualités personnelles</h2>
+
+            <div class="soft-list">
+                <span>Esprit d'équipe</span>
+                <span>Motivation</span>
+                <span>Organisation</span>
+                <span>Autonomie</span>
+                <span>Apprentissage continu</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Mon Site Personnel</p>
+    </footer>
+
+</body>
+
+</html>

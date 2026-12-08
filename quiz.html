@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz HTML et CSS</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 25px;
+        }
+
+        .quiz-container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+        }
+
+        .quiz-container h2 {
+            color: #123b60;
+            margin-bottom: 15px;
+        }
+
+        .quiz-intro {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .question {
+            background: #f5f8fb;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            border-left: 4px solid #2675aa;
+        }
+
+        .question p {
+            font-weight: bold;
+            color: #123b60;
+            margin-bottom: 12px;
+        }
+
+        .question label {
+            display: block;
+            margin: 10px 0;
+            cursor: pointer;
+            color: #444;
+        }
+
+        .question input {
+            margin-right: 8px;
+            accent-color: #205985;
+        }
+
+        button {
+            background: #123b60;
+            color: white;
+            padding: 13px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #2675aa;
+            transform: translateY(-2px);
+        }
+
+        #resultat {
+            display: none;
+            margin-top: 35px;
+        }
+
+        .result-header {
+            background: #123b60;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        .result-header h2 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .score {
+            font-size: 45px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .result-message {
+            font-size: 18px;
+        }
+
+        .result-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .stat-card h3 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .correct-number {
+            color: #218838;
+        }
+
+        .incorrect-number {
+            color: #dc3545;
+        }
+
+        .correction-title {
+            color: #123b60;
+            margin-bottom: 18px;
+        }
+
+        .answer-card {
+            background: white;
+            padding: 18px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border-left: 5px solid;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .answer-card.correct {
+            border-color: #218838;
+            background: #f0fff4;
+        }
+
+        .answer-card.incorrect {
+            border-color: #dc3545;
+            background: #fff5f5;
+        }
+
+        .answer-card h4 {
+            color: #123b60;
+            margin-bottom: 10px;
+        }
+
+        .answer-card p {
+            margin: 6px 0;
+            color: #444;
+        }
+
+        .good-answer {
+            color: #218838;
+            font-weight: bold;
+        }
+
+        .bad-answer {
+            color: #dc3545;
+            font-weight: bold;
+        }
+
+        .retry-button {
+            display: block;
+            margin: 25px auto 0;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 15px;
+            }
+
+            .quiz-container {
+                padding: 18px;
+            }
+
+            .result-stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .score {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mon site personnel</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="stages.html">Stages</a>
+            <a href="manifestations.html">Manifestations</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+            <a href="temoignage.html">Témoignage</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="quiz-container">
+
+            <h2>Quiz : HTML et CSS</h2>
+
+            <p class="quiz-intro">
+                Testez vos connaissances sur HTML et CSS en répondant aux 10 questions suivantes.
+            </p>
+
+            <form id="quizForm">
+
+                <div class="question">
+                    <p>1. Que signifie HTML ?</p>
+                    <label><input type="radio" name="q1" value="a"> HyperText Markup Language</label>
+                    <label><input type="radio" name="q1" value="b"> HighText Machine Language</label>
+                    <label><input type="radio" name="q1" value="c"> Hyper Transfer Main Language</label>
+                    <label><input type="radio" name="q1" value="d"> Home Tool Markup Language</label>
+                </div>
+
+                <div class="question">
+                    <p>2. Quelle balise permet de créer un titre principal ?</p>
+                    <label><input type="radio" name="q2" value="a"> &lt;p&gt;</label>
+                    <label><input type="radio" name="q2" value="b"> &lt;h1&gt;</label>
+                    <label><input type="radio" name="q2" value="c"> &lt;img&gt;</label>
+                    <label><input type="radio" name="q2" value="d"> &lt;table&gt;</label>
+                </div>
+
+                <div class="question">
+                    <p>3. Quelle balise permet d'insérer un lien ?</p>
+                    <label><input type="radio" name="q3" value="a"> &lt;link&gt;</label>
+                    <label><input type="radio" name="q3" value="b"> &lt;img&gt;</label>
+                    <label><input type="radio" name="q3" value="c"> &lt;a&gt;</label>
+                    <label><input type="radio" name="q3" value="d"> &lt;div&gt;</label>
+                </div>
+
+                <div class="question">
+                    <p>4. Quel attribut permet de préciser la source d'une image ?</p>
+                    <label><input type="radio" name="q4" value="a"> href</label>
+                    <label><input type="radio" name="q4" value="b"> src</label>
+                    <label><input type="radio" name="q4" value="c"> alt</label>
+                    <label><input type="radio" name="q4" value="d"> class</label>
+                </div>
+
+                <div class="question">
+                    <p>5. Que signifie CSS ?</p>
+                    <label><input type="radio" name="q5" value="a"> Computer Style System</label>
+                    <label><input type="radio" name="q5" value="b"> Creative Style Sheet</label>
+                    <label><input type="radio" name="q5" value="c"> Cascading Style Sheets</label>
+                    <label><input type="radio" name="q5" value="d"> Colorful Style System</label>
+                </div>
+
+                <div class="question">
+                    <p>6. Quelle propriété CSS change la couleur du texte ?</p>
+                    <label><input type="radio" name="q6" value="a"> background-color</label>
+                    <label><input type="radio" name="q6" value="b"> font-size</label>
+                    <label><input type="radio" name="q6" value="c"> color</label>
+                    <label><input type="radio" name="q6" value="d"> margin</label>
+                </div>
+
+                <div class="question">
+                    <p>7. Quelle propriété CSS permet de modifier la taille du texte ?</p>
+                    <label><input type="radio" name="q7" value="a"> font-size</label>
+                    <label><input type="radio" name="q7" value="b"> text-color</label>
+                    <label><input type="radio" name="q7" value="c"> padding</label>
+                    <label><input type="radio" name="q7" value="d"> border</label>
+                </div>
+
+                <div class="question">
+                    <p>8. Quelle balise permet de créer un paragraphe ?</p>
+                    <label><input type="radio" name="q8" value="a"> &lt;h2&gt;</label>
+                    <label><input type="radio" name="q8" value="b"> &lt;p&gt;</label>
+                    <label><input type="radio" name="q8" value="c"> &lt;body&gt;</label>
+                    <label><input type="radio" name="q8" value="d"> &lt;footer&gt;</label>
+                </div>
+
+                <div class="question">
+                    <p>9. Quelle propriété CSS permet de définir une couleur de fond ?</p>
+                    <label><input type="radio" name="q9" value="a"> color</label>
+                    <label><input type="radio" name="q9" value="b"> background-color</label>
+                    <label><input type="radio" name="q9" value="c"> font-family</label>
+                    <label><input type="radio" name="q9" value="d"> text-align</label>
+                </div>
+
+                <div class="question">
+                    <p>10. Quelle balise contient le contenu visible d'une page HTML ?</p>
+                    <label><input type="radio" name="q10" value="a"> &lt;head&gt;</label>
+                    <label><input type="radio" name="q10" value="b"> &lt;title&gt;</label>
+                    <label><input type="radio" name="q10" value="c"> &lt;body&gt;</label>
+                    <label><input type="radio" name="q10" value="d"> &lt;meta&gt;</label>
+                </div>
+
+                <button type="submit">Valider mes réponses</button>
+
+            </form>
+
+            <div id="resultat"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Mon site personnel</p>
+    </footer>
+
+    <script>
+
+        const bonnesReponses = {
+            q1: "a",
+            q2: "b",
+            q3: "c",
+            q4: "b",
+            q5: "c",
+            q6: "c",
+            q7: "a",
+            q8: "b",
+            q9: "b",
+            q10: "c"
+        };
+
+        const propositions = {
+            q1: {
+                a: "HyperText Markup Language",
+                b: "HighText Machine Language",
+                c: "Hyper Transfer Main Language",
+                d: "Home Tool Markup Language"
+            },
+            q2: {
+                a: "<p>",
+                b: "<h1>",
+                c: "<img>",
+                d: "<table>"
+            },
+            q3: {
+                a: "<link>",
+                b: "<img>",
+                c: "<a>",
+                d: "<div>"
+            },
+            q4: {
+                a: "href",
+                b: "src",
+                c: "alt",
+                d: "class"
+            },
+            q5: {
+                a: "Computer Style System",
+                b: "Creative Style Sheet",
+                c: "Cascading Style Sheets",
+                d: "Colorful Style System"
+            },
+            q6: {
+                a: "background-color",
+                b: "font-size",
+                c: "color",
+                d: "margin"
+            },
+            q7: {
+                a: "font-size",
+                b: "text-color",
+                c: "padding",
+                d: "border"
+            },
+            q8: {
+                a: "<h2>",
+                b: "<p>",
+                c: "<body>",
+                d: "<footer>"
+            },
+            q9: {
+                a: "color",
+                b: "background-color",
+                c: "font-family",
+                d: "text-align"
+            },
+            q10: {
+                a: "<head>",
+                b: "<title>",
+                c: "<body>",
+                d: "<meta>"
+            }
+        };
+
+        const form = document.getElementById("quizForm");
+        const resultat = document.getElementById("resultat");
+
+        form.addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            let score = 0;
+            let corrections = "";
+
+            for (let i = 1; i <= 10; i++) {
+
+                const nom = "q" + i;
+
+                const choix = document.querySelector(
+                    'input[name="' + nom + '"]:checked'
+                );
+
+                const reponseChoisie = choix ? choix.value : null;
+                const bonneReponse = bonnesReponses[nom];
+
+                const estCorrecte = reponseChoisie === bonneReponse;
+
+                if (estCorrecte) {
+                    score++;
+                }
+
+                const texteChoisi = reponseChoisie
+                    ? propositions[nom][reponseChoisie]
+                    : "Aucune réponse choisie";
+
+                const texteCorrect = propositions[nom][bonneReponse];
+
+                corrections += `
+                <div class="answer-card ${estCorrecte ? 'correct' : 'incorrect'}">
+
+                    <h4>
+                        Question ${i}
+                        ${estCorrecte ? '✓' : '✗'}
+                    </h4>
+
+                    <p>
+                        <strong>Votre réponse :</strong>
+                        <span class="${estCorrecte ? 'good-answer' : 'bad-answer'}">
+                            ${texteChoisi}
+                        </span>
+                    </p>
+
+                    <p>
+                        <strong>Bonne réponse :</strong>
+                        <span class="good-answer">${texteCorrect}</span>
+                    </p>
+
+                </div>
+            `;
+            }
+
+            let message = "";
+
+            if (score >= 8) {
+                message = "Excellent travail ! Vous maîtrisez très bien HTML et CSS.";
+            } else if (score >= 5) {
+                message = "Bon travail ! Continuez à vous entraîner.";
+            } else {
+                message = "Continuez vos efforts ! Vous pouvez progresser.";
+            }
+
+            resultat.innerHTML = `
+            <div class="result-header">
+                <h2>Résultat du quiz</h2>
+                <div class="score">${score} / 10</div>
+                <p class="result-message">${message}</p>
+            </div>
+
+            <div class="result-stats">
+
+                <div class="stat-card">
+                    <h3 class="correct-number">${score}</h3>
+                    <p>Réponses correctes</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 class="incorrect-number">${10 - score}</h3>
+                    <p>Réponses incorrectes</p>
+                </div>
+
+            </div>
+
+            <h3 class="correction-title">Correction détaillée</h3>
+
+            ${corrections}
+
+            <button class="retry-button" onclick="recommencerQuiz()">
+                Recommencer le quiz
+            </button>
+        `;
+
+            resultat.style.display = "block";
+
+            resultat.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        });
+
+        function recommencerQuiz() {
+
+            form.reset();
+
+            resultat.style.display = "none";
+            resultat.innerHTML = "";
+
+            form.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }
+
+    </script>
+
+</body>
+
+</html>
