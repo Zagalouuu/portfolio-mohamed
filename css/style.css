@@ -1,0 +1,529 @@
+/* =========================================
+   1. STYLE GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================================
+   2. EN-TETE
+========================================= */
+
+header {
+    background: linear-gradient(135deg, #123b60, #205985);
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   3. NAVIGATION
+========================================= */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #3989bc;
+    border-radius: 6px;
+}
+
+/* =========================================
+   4. CONTENU PRINCIPAL
+========================================= */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    flex: 1;
+}
+
+/* =========================================
+   5. SECTION HERO
+========================================= */
+
+.hero {
+    background-color: white;
+    padding: 40px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-content h2 {
+    font-size: 34px;
+    color: #123b60;
+    margin-bottom: 15px;
+}
+
+.hero-content h3 {
+    color: #555;
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.hero-content h4 {
+    color: #123b60;
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+.hero-content p {
+    margin-top: 15px;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.speciality {
+    color: #2675aa;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* =========================================
+   6. PHOTO DE PROFIL
+========================================= */
+
+.hero-image {
+    flex: 0 0 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+    border: 4px solid white;
+    box-shadow: 0 8px 25px rgba(18, 59, 96, 0.20);
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================================
+   7. BOUTONS
+========================================= */
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #123b60;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #2675aa;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: white;
+    color: #123b60;
+    border: 2px solid #123b60;
+}
+
+.btn-secondary:hover {
+    background-color: #123b60;
+    color: white;
+}
+
+/* =========================================
+   8. SECTION A PROPOS
+========================================= */
+
+.about {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.about h2 {
+    color: #123b60;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.about p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   9. CARTES INFORMATIONS
+========================================= */
+
+.information {
+    margin-top: 30px;
+}
+
+.information>h2 {
+    color: #123b60;
+    font-size: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.info-container {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background-color: white;
+    flex: 1 1 220px;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+    border-bottom: 4px solid #2675aa;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.info-card h3 {
+    color: #123b60;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.info-card p {
+    font-size: 15px;
+}
+
+.info-card a {
+    display: inline-block;
+    color: #2675aa;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.info-card a:hover {
+    color: #123b60;
+}
+
+/* =========================================
+   10. OBJECTIF PROFESSIONNEL
+========================================= */
+
+.objective {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #2675aa;
+}
+
+.objective h2 {
+    color: #123b60;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.objective p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* =========================================
+   11. RESEAUX SOCIAUX
+========================================= */
+
+.social {
+    text-align: center;
+    padding: 35px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.social h2 {
+    color: #123b60;
+    margin-bottom: 18px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #123b60;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background-color: #f1f5f9;
+    transition: 0.3s;
+}
+
+.social-link img {
+    width: 28px;
+    height: 28px;
+}
+
+.social-link:hover {
+    transform: translateY(-5px);
+    background-color: #e2eaf2;
+}
+
+.facebook img {
+    filter: invert(28%) sepia(85%) saturate(1500%) hue-rotate(190deg);
+}
+
+.instagram img {
+    filter: invert(35%) sepia(80%) saturate(1500%) hue-rotate(290deg);
+}
+
+.linkedin img {
+    filter: invert(30%) sepia(90%) saturate(1500%) hue-rotate(170deg);
+}
+
+/* =========================================
+   12. PIED DE PAGE
+========================================= */
+
+footer {
+    background-color: #123b60;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+footer p {
+    font-size: 15px;
+}
+
+/* =========================================
+   13. RESPONSIVE TABLETTE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 27px;
+    }
+
+    .hero-content h3 {
+        font-size: 18px;
+    }
+
+    .hero-content p {
+        text-align: center;
+    }
+
+    .hero-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 280px;
+        height: 330px;
+    }
+
+    .information {
+        flex-direction: column;
+    }
+
+    .info-container {
+        flex-direction: column;
+    }
+
+    .info-card {
+        width: 100%;
+    }
+
+    .about,
+    .objective {
+        padding: 25px;
+    }
+
+    .social {
+        padding: 25px 15px;
+    }
+
+    .social-icons {
+        gap: 15px;
+    }
+}
+
+/* =========================================
+   14. RESPONSIVE TELEPHONE
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 25px 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 24px;
+    }
+
+    .hero-content h3 {
+        font-size: 17px;
+    }
+
+    .hero-content h4 {
+        font-size: 17px;
+    }
+
+    .hero-buttons .btn {
+        display: block;
+        margin: 10px auto;
+    }
+
+    .hero-image img {
+        max-width: 230px;
+        height: 280px;
+    }
+
+    .social-icons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .social-link {
+        width: 200px;
+        justify-content: center;
+    }
+
+    .about,
+    .objective {
+        padding: 20px;
+    }
+
+    .info-card {
+        padding: 22px;
+    }
+
+    .information>h2,
+    .objective h2,
+    .about h2 {
+        font-size: 22px;
+    }
+}
